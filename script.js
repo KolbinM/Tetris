@@ -430,7 +430,7 @@ window.addEventListener('keydown', function(e) {
         }
     }
 
-    if (e.code == "ArrowLeft") {
+    if (e.key == "ArrowLeft") {
         GetNewState(-1);
     };
     if (e.code == "ArrowRight") {
