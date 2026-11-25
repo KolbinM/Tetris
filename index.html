@@ -1,74 +1,25 @@
-<!DOCTYPE html>
-<html lang="ru">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>Tetris</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div class="game">
-            <div class="board-wrap">
-                <div class="board" id="board" aria-label="Игровое поле"></div>
-
-                <div class="overlay hidden" id="pauseOverlay">
-                    <h2>Пауза</h2>
-                    <p>Нажмите <b>P</b>, чтобы продолжить</p>
-                </div>
-
-                <div class="overlay hidden" id="gameoverOverlay">
-                    <h2>Игра окончена</h2>
-                    <p id="finalScore">Ваши очки: 0</p>
-                    <button class="button" id="restartBtn">Играть снова</button>
-                </div>
+    <html lang="en">
+        <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="widht=device-width, initial-scale=1.0">
+            <meta http-equiv="X-UA-Compatible" content="ie=edeg">
+            <title>
+                Tetris                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+            </title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <div class="main">
             </div>
-
-            <aside class="side">
-                <div class="panel stat">
-                    <span class="label">Очки</span>
-                    <span class="value" id="score">0</span>
-                </div>
-                <div class="panel stat">
-                    <span class="label">Уровень</span>
-                    <span class="value" id="level">1</span>
-                </div>
-                <div class="panel stat">
-                    <span class="label">Линии</span>
-                    <span class="value" id="lines">0</span>
-                </div>
-
-                <div class="panel">
-                    <span class="label">Следующая</span>
-                    <div class="preview" id="next"></div>
-                </div>
-
-                <div class="panel">
-                    <span class="label">Хранить (C)</span>
-                    <div class="preview" id="hold"></div>
-                </div>
-
-                <div class="controls">
-                    <h2>Управление</h2>
-                    <p><b>← →</b> — двигать</p>
-                    <p><b>↓</b> — ускорить</p>
-                    <p><b>↑ / X / Z</b> — повернуть</p>
-                    <p><b>Пробел</b> — сброс вниз</p>
-                    <p><b>C</b> — сохранить фигуру</p>
-                    <p><b>P / Esc</b> — пауза</p>
-                </div>
-            </aside>
-        </div>
-
-        <div class="modal-overlay" id="startOverlay">
-            <div class="modal" id="startModal">
-                <h2>Выберите уровень сложности</h2>
-                <button class="button easy" data-diff="easy">Easy</button>
-                <button class="button normal" data-diff="normal">Normal</button>
-                <button class="button hard" data-diff="hard">Hard</button>
+            <input type="text" readonly>
+            <div class="controls">
+            <h2>Controls</h2>
+            <p>Вправо - стрелка вправо</p>
+            <p>Влево - стрелка влево</p>
+            <p>Повернуть фигуру - стрелка вверх</p>
+            <p>Ускорить фигуру - стрелка вниз</p>
             </div>
-        </div>
-
-        <script src="script.js"></script>
-    </body>
-</html>
+            <script src="script.js">
+            </script>
+        </body>
+    </html>
